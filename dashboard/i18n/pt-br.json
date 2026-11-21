@@ -19,7 +19,7 @@
 		"login": "Entrar",
 		"logout": "Sair",
 		"rcscript": "Mudanças recentes",
-		"refresh": "Atualizar lista de servidores",
+		"refresh": "Atualizar dados do servidor",
 		"save": "Salvar",
 		"selector": "Seletor de servidor",
 		"settings": "Configurações",
@@ -133,8 +133,12 @@
 			"title": "Atualização bem-sucedida!"
 		},
 		"refreshfail": {
-			"text": "Não foi possível atualizar sua lista de servidores, tente novamente.",
+			"text": "Não foi possível atualizar sua lista de servidores. Tente novamente.",
 			"title": "A atualização falhou!"
+		},
+		"refreshforced": {
+			"text": "Não foi possível salvar suas configurações pois sua lista de servidores estava desatualizada. Tente novamente.",
+			"title": "Sua lista de servidores foi atualizada com sucesso!"
 		},
 		"save": {
 			"text": "As configurações foram atualizadas com sucesso.",
@@ -201,6 +205,7 @@
 			"buttons_filerevert": "Reverter para a versão anterior do arquivo.",
 			"buttons_move": "Reverter a movimentação da página.",
 			"buttons_rollback": "Reverter as últimas edições na página feita pelo usuário.",
+			"buttons_thank": "Agradecer o usuário.",
 			"buttons_undo": "Desfazer a edição da página.",
 			"channel": "Canal:",
 			"confirm": "Tem certeza de que deseja excluir o webhook de mudanças recentes?",
