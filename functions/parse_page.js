@@ -133,7 +133,7 @@ export default function parse_page(lang, msg, content, embed, wiki, reaction, {n
 	}
 	return ( isMessage(msg) ? msg.sendChannel( {
 		content,
-		embeds: [EmbedBuilder.from(embed).setDescription( WB_EMOJI.loading + ' **' + lang.get('search.loading') + '**' )]
+		embeds: [EmbedBuilder.from(embed).setThumbnail( null ).setImage( null ).setDescription( WB_EMOJI.loading + ' **' + lang.get('search.loading') + '**' )]
 	} ) : Promise.resolve(true) ).then( message => {
 		if ( !message ) return;
 		if ( ns === 8 ) {
